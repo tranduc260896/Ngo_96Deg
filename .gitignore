@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.vercel/
+NTT220_PIC/
+*.log
+.env*
+.DS_Store
+Thumbs.db

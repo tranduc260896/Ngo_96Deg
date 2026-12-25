@@ -1,0 +1,31 @@
+/* Design Tokens - Tiệm Bánh Ngõ by 96 Degrees */
+:root {
+  --color-primary: #801C28;
+  --color-primary-hover: #9A2332;
+  --color-primary-deep: #5A1019;
+  --color-on-primary: #FDF9EE;
+  --color-secondary: #811F20;
+  --color-on-secondary: #FFFFFF;
+  --color-accent: #E5B53A;
+  --color-on-accent: #3B0D12;
+  --color-background: #FDF9EE;
+  --color-surface-soft: #F6EEDC;
+  --color-foreground: #2E1416;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #2E1416;
+  --color-muted: #EFE5D3;
+  --color-muted-foreground: #6B4C4F;
+  --color-border: #E6D7BE;
+  --color-destructive: #B91C1C;
+  --color-on-destructive: #FFFFFF;
+  --color-ring: #801C28;
+  --font-heading: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+}
