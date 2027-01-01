@@ -137,7 +137,16 @@ export function Footer({ onNavigate }: FooterProps) {
 
         <div className="mt-10 pt-6 border-t border-[#FDF9EE]/15 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#FDF9EE]/70">
           <p>© {new Date().getFullYear()} {STORE_INFO.brandName}. All rights reserved.</p>
-          <p>Zalo &amp; Hotline: {STORE_INFO.zaloPhone} · Đặt bánh sinh nhật trước 2–3 ngày</p>
+          <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
+            <span>Zalo &amp; Hotline: {STORE_INFO.zaloPhone} · Đặt bánh sinh nhật trước 2–3 ngày</span>
+            <span aria-hidden="true" className="opacity-40">|</span>
+            <a
+              href="/kho"
+              className="text-[#E5B53A]/90 hover:text-[#E5B53A] font-semibold underline-offset-2 hover:underline transition-colors"
+            >
+              Nội bộ · Kho &amp; Bếp
+            </a>
+          </div>
         </div>
       </div>
     </footer>

@@ -5,6 +5,14 @@
   "outputDirectory": "dist",
   "rewrites": [
     {
+      "source": "/kho",
+      "destination": "/kho.html"
+    },
+    {
+      "source": "/kho/(.*)",
+      "destination": "/kho.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
